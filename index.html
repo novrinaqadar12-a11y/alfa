@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Alfa</title>
+
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f7f7f7;
+      color: #000;
+    }
+
+    /* Navbar Hitam */
+    .navbar {
+      background-color: #333;
+      color: white;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .navbar h1 {
+      font-size: 20px;
+      letter-spacing: 2px;
+    }
+
+    /* Header Biru */
+    header {
+      background-color: #77BEF0;
+      color: white;
+      padding: 10px 0;
+    }
+
+    .nav-links {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size:16px;
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover {
+      text-decoration: underline;
+      color:#0046FF;
+      font-size:20px;
+      transform: scale(1.1);
+    }
+
+    .nav-links a:focus {
+      outline: 2px solid #fff;
+      border-radius: 4px;
+      background-color: #4aa7e3;
+    }
+
+    /* Tentang */
+    .tentang {
+      background-color: #cde3f9;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .tentang-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .gambar:hover {
+      transform: scale(1.1);
+      background-color: #4aa7e3;
+    }
+
+    .deskripsi h2 {
+      font-size: 22px;
+      margin-bottom: 10px;
+    }
+
+    .deskripsi p {
+      max-width: 500px;
+      margin-bottom: 15px;
+      text-align: center;  /* ⬅️ tulisan sudah jadi tengah */
+    }
+
+    .deskripsi button {
+      background-color: #77BEF0;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .deskripsi button:hover {
+      background-color: #4aa7e3;
+      transform: scale(1.05);
+    }
+
+    /* Pengalaman */
+    .pengalaman {
+      background-color: #fff;
+      padding: 30px;
+    }
+
+    .pengalaman h2 {
+      text-align: center;
+      margin-bottom: 15px;
+    }
+
+    .card {
+      background-color: #cde3f9;
+      padding: 15px;
+      border-radius: 8px;
+      margin-bottom: 15px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      background-color: #b0d5f5;
+      transform: translateY(-5px);
+    }
+
+    /* Project */
+    .project {
+      background-color: #fff;
+      padding: 30px;
+      text-align: center;
+    }
+
+    .project-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 15px;
+      margin-top: 15px;
+    }
+
+    .project-box {
+      background-color: #cde3f9;
+      width: 80%;
+      padding: 10px;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    .project-box:hover {
+      background-color: #b0d5f5;
+      transform: scale(1.05);
+    } 
+    
+  .img-box {
+      background-color: #fff;
+      height: 100px;
+      border-radius: 6px;
+      margin-bottom: 10px;
+    }
+    
+    /* Footer */
+    footer {
+      background-color: #77BEF0;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+    
+
+    footer:hover {
+      background-color: #4aa7e3;
+    }
+
+    /* RESPONSIVE TABLET */
+    @media (max-width: 768px) {
+      .nav-links a {
+        font-size: 14px;
+      }
+
+      .project-box {
+        width: 45%;
+      }
+    
+    /* RESPONSIVE HP */
+    @media (max-width: 480px) {
+      .navbar h1 {
+        font-size: 16px;
+      }
+
+      .nav-links a {
+        font-size: 14px;
+      }
+
+      .deskripsi h2 {
+        font-size: 18px;
+      }
+
+      .deskripsi p {
+        font-size: 14px;
+        padding: 0 10px;
+      }
+
+      .project-box {
+        width: 80%;
+      }
+
+      .card {
+        padding: 12px;
+      }
+    
+    /* FOTO PROFIL */
+.gambar {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background-image: url("IMG-20251121-WA0023.jpg");
+  background-size: cover;
+  background-position: center;
+  border: 4px solid #77BEF0;
+  margin-bottom: 15px;
+  transition: 0.3s;
+ {
+
+  </style>
+</head>
+<body>
+
+  <div class="navbar">
+    <h1>PORTOFOLIO ALFA</h1>
+  </div>
+
+  <header>
+    <div class="nav-links">
+      <a href="#">Alfa</a>
+      <a href="index.html">Home</a>
+      <a href="tentang.html">Tentang Saya</a>
+      <a href="Portofolio.html">Portofolio</a>
+    </div>
+  </header>
+
+  <section class="tentang">
+    <div class="tentang-container">
+      <div class="gambar"></div>
+
+      <div class="deskripsi">
+        <h2>ALFA SALAM</h2>
+        <p>
+          Saya adalah seorang programmer web yang berdedikasi dengan pengalaman
+          dalam membangun dan mengembangkan aplikasi web yang responsif dan user-friendly.
+          Saya memiliki pemahaman mendalam tentang pengembangan front-end dan back-end,
+          serta berpengalaman dalam bekerja dengan berbagai alat dan teknologi modern.
+        </p>
+        <button>Hubungi saya</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="pengalaman">
+    <h2>Pengalaman Saya</h2>
+
+    <div class="card">
+      <p><b>1. Web Developer – PT. Teknologi Inovatif (2020–2022)</b></p>
+      <p>Sebagai Web Developer di PT. Teknologi Inovatif, saya bertanggung jawab untuk merancang,
+        mengembangkan, dan memelihara aplikasi web menggunakan HTML5, CSS3, dan JavaScript (React.js),
+        serta backend dengan Node.js dan Express. </p>
+    </div>
+
+    <div class="card">
+      <p><b>2. Senior Web Developer – CV. Kreatif Digital (2022–Sekarang)</b></p>
+      <p>Sebagai Senior Web Developer di CV. Kreatif Digital, saya memimpin tim pengembangan
+        web dalam berbagai proyek berbasis MERN Stack dan mengimplementasikan RESTful API. </p>
+    </div>
+  </section>
+
+  <section class="project">
+    <h2>Project Saya</h2>
+
+    <div class="project-container">
+      <div class="project-box">
+        <div class="img-box"></div>
+        <p>Project 1</p>
+        <button>Lihat Detail</button>
+      </div>
+
+      <div class="project-box">
+        <div class="img-box"></div>
+        <p>Project 2</p>
+        <button>Lihat Detail</button>
+      </div>
+
+      <div class="project-box">
+        <div class="img-box"></div>
+        <p>Project 3</p>
+        <button>Lihat Detail</button>
+      </div>
+
+      <div class="project-box">
+        <div class="img-box"></div>
+        <p>Project 4</p>
+        <button>Lihat Detail</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Copyright ©2025 Alfa</p>
+  </footer>
+
+</body>
+</html>
